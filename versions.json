@@ -4,7 +4,7 @@
   "go": {
     "image": "golang",
     "tag": "1.27.4-trixie",
-    "digest": "sha256:f18c3d73a184fb0582828510722e723b63a93f7188d11dd223d9be6f6880e65d"
+    "digest": "sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee"
   },
   "images": {
     "mariadb-12.3": {
@@ -70,11 +70,11 @@
     "mariadb-10.11": {
       "engine": "mariadb",
       "line": "10.11",
-      "release": "10.11.19",
+      "release": "10.11.20",
       "base": {
         "image": "mariadb",
-        "tag": "10.11.19",
-        "digest": "sha256:e5fe75b2b9de0eb9f6f9a4d9c97272fb3a7480e389ccd487a786bab2a12cc0d7"
+        "tag": "10.11.20",
+        "digest": "sha256:aed943ea1f5904cc600bc1459fb25fe09b1a4cf76b6c1ef9a65af57a8b9f1738"
       },
       "packages": {
         "jq": "1.6-2.1ubuntu3.2",
