@@ -3,87 +3,87 @@
   "sdk": "1.0.0",
   "go": {
     "image": "golang",
-    "tag": "1.27.4-trixie",
-    "digest": "sha256:f18c3d73a184fb0582828510722e723b63a93f7188d11dd223d9be6f6880e65d"
+    "tag": "1.27.5-trixie",
+    "digest": "sha256:9e90ede802d84ae4c908cea5ebd9751386bd5c925d94e51c45b38844341e4e50"
   },
   "images": {
     "mariadb-12.3": {
       "engine": "mariadb",
       "line": "12.3",
-      "release": "12.3.3",
+      "release": "12.3.4",
       "base": {
         "image": "mariadb",
-        "tag": "12.3.3",
-        "digest": "sha256:4aaf88b3106382c8c18e49f0cec60267be618fc22f858c4503afb2a2555afed3"
+        "tag": "12.3.4",
+        "digest": "sha256:b34e1f2b9d369e43e98f3345357ad009bbbe05ccba97c83f1ee616b6f614d021"
       },
       "packages": {
-        "jq": "1.7.1-3ubuntu0.24.04.2",
-        "curl": "8.5.0-2ubuntu10.16"
+        "jq": "1.7.1-3ubuntu0.24.04.3",
+        "curl": "8.5.0-2ubuntu10.17"
       },
       "modules": {
         "rclone": {
           "module": "github.com/rclone/rclone",
-          "version": "1.76.0"
+          "version": "1.76.1"
         }
       }
     },
     "mariadb-11.8": {
       "engine": "mariadb",
       "line": "11.8",
-      "release": "11.8.9",
+      "release": "11.8.10",
       "base": {
         "image": "mariadb",
-        "tag": "11.8.9",
-        "digest": "sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc"
+        "tag": "11.8.10",
+        "digest": "sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8"
       },
       "packages": {
-        "jq": "1.7.1-3ubuntu0.24.04.2",
-        "curl": "8.5.0-2ubuntu10.16"
+        "jq": "1.7.1-3ubuntu0.24.04.3",
+        "curl": "8.5.0-2ubuntu10.17"
       },
       "modules": {
         "rclone": {
           "module": "github.com/rclone/rclone",
-          "version": "1.76.0"
+          "version": "1.76.1"
         }
       }
     },
     "mariadb-11.4": {
       "engine": "mariadb",
       "line": "11.4",
-      "release": "11.4.13",
+      "release": "11.4.14",
       "base": {
         "image": "mariadb",
-        "tag": "11.4.13",
-        "digest": "sha256:a8992b5e5404d11e03c54a31d0c1bdea3fd116d283aa6d1a627551f29045309b"
+        "tag": "11.4.14",
+        "digest": "sha256:a106fece95d9c406df814614fb6c7922df0687a04b38810c794223e12758eca0"
       },
       "packages": {
-        "jq": "1.7.1-3ubuntu0.24.04.2",
-        "curl": "8.5.0-2ubuntu10.16"
+        "jq": "1.7.1-3ubuntu0.24.04.3",
+        "curl": "8.5.0-2ubuntu10.17"
       },
       "modules": {
         "rclone": {
           "module": "github.com/rclone/rclone",
-          "version": "1.76.0"
+          "version": "1.76.1"
         }
       }
     },
     "mariadb-10.11": {
       "engine": "mariadb",
       "line": "10.11",
-      "release": "10.11.19",
+      "release": "10.11.20",
       "base": {
         "image": "mariadb",
-        "tag": "10.11.19",
-        "digest": "sha256:e5fe75b2b9de0eb9f6f9a4d9c97272fb3a7480e389ccd487a786bab2a12cc0d7"
+        "tag": "10.11.20",
+        "digest": "sha256:c337adf7a93246ddfda55015e45c8c7a0c7cb04674e4fcde7f8c471dd4f1cf71"
       },
       "packages": {
-        "jq": "1.6-2.1ubuntu3.2",
-        "curl": "7.81.0-1ubuntu1.30"
+        "jq": "1.6-2.1ubuntu3.4",
+        "curl": "7.81.0-1ubuntu1.32"
       },
       "modules": {
         "rclone": {
           "module": "github.com/rclone/rclone",
-          "version": "1.76.0"
+          "version": "1.76.1"
         }
       }
     }
