@@ -17,7 +17,7 @@
         "digest": "sha256:b34e1f2b9d369e43e98f3345357ad009bbbe05ccba97c83f1ee616b6f614d021"
       },
       "packages": {
-        "jq": "1.7.1-3ubuntu0.24.04.3",
+        "jq": "1.7.1-3ubuntu0.24.04.4",
         "curl": "8.5.0-2ubuntu10.17"
       },
       "modules": {
@@ -37,7 +37,7 @@
         "digest": "sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8"
       },
       "packages": {
-        "jq": "1.7.1-3ubuntu0.24.04.3",
+        "jq": "1.7.1-3ubuntu0.24.04.4",
         "curl": "8.5.0-2ubuntu10.17"
       },
       "modules": {
@@ -57,7 +57,7 @@
         "digest": "sha256:a106fece95d9c406df814614fb6c7922df0687a04b38810c794223e12758eca0"
       },
       "packages": {
-        "jq": "1.7.1-3ubuntu0.24.04.3",
+        "jq": "1.7.1-3ubuntu0.24.04.4",
         "curl": "8.5.0-2ubuntu10.17"
       },
       "modules": {
